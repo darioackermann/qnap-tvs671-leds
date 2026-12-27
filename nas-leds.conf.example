@@ -1,0 +1,16 @@
+# Copy to nas-leds.conf (next to nas-leds.sh) and adjust. Sourced as bash.
+
+# SMBus number. Leave empty to auto-detect the "SMBus I801 adapter".
+#BUS=0
+
+# Bay number -> /dev/disk/by-path slot name. Find yours with
+#   ls -l /dev/disk/by-path/ | grep -v -- -part
+# then confirm with `nas-leds.sh test`.
+#BAYS=(
+#  [1]="pci-0000:00:1f.2-ata-1"
+#  [2]="pci-0000:00:1f.2-ata-2"
+#  [3]="pci-0000:00:1f.2-ata-3"
+#  [4]="pci-0000:00:1f.2-ata-4"
+#  [5]="pci-0000:77:00.0-ata-2"
+#  [6]="pci-0000:78:00.0-ata-2"
+#)
